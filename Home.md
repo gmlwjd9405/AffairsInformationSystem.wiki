@@ -5,6 +5,8 @@
 * 학사 정보
 - id, password, name, gender, email에 대한 정보를 가짐
 
+
+
 ## V(view)
 ### * course.jsp
 * main 화면
@@ -51,6 +53,8 @@
 * error 화면
 - 이용자가 go to home page 클릭 시 --> index page
 
+
+
 ## C(controller)
 ### * CourseController.java
 * login에 대한 server의 처리
@@ -67,15 +71,17 @@
  2. --customer넘겨줌--> registerSuccess page
 - 해당 정보 중 하나라도 입력되지 않거나 로그인 아이디가 중복인 경우 회원가입 불가능 --> reagisterFail page
 
+
+
 ## Service
 ### * CourseService.java
 * login에 대한 server의 처리
 
 
+
 ## DAO
 ### * CourseDAO.java
 * login에 대한 server의 처리
-
 
 ### * CourseMapper.java
 * login에 대한 server의 처리
