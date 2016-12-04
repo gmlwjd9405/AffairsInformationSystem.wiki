@@ -12,14 +12,13 @@
 ### * home.jsp
 * main 화면
 - 이용자가 원하는 목록 선택하여 해당 page로 이동 
-***
-`<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
+- =>`<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
 - 목록 정보
-  1) Show all Courses
-  2) Inquiry course credits per semester
-  3) Credit details 
-  4) Register for a course 
-  5) Registration details </a>
+  1. 1) Show all Courses
+  2. 2) Inquiry course credits per semester
+  3. 3) Credit details 
+  4. 4) Register for a course 
+  5. 5) Registration details </a>
 
 ### * course.jsp
 * 수강했던 모든 과목 출력 화면
