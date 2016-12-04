@@ -12,7 +12,7 @@
 
 ## course.jsp
 * 수강했던 모든 과목 출력 화면
-- ***목록 정보 : ***
+- ***목록 정보***
   1) Show all Courses
 - Controller...에서 이 jsp로 내용을 넘겨준다.
 - **items="${course}**로 넘겨받은 내용을 forEach로 반복하며 수강했던 모든 과목에 대한 정보를 출력한다.
