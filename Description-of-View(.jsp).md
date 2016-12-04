@@ -1,5 +1,5 @@
 # V(view)
-## * home.jsp
+## home.jsp
 * main 화면
 - 이용자가 원하는 목록 선택하여 해당 page로 이동 
 - =>`<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
@@ -10,16 +10,16 @@
   4. 4) Register for a course 
   5. 5) Registration details </a>
 
-## * course.jsp
+## course.jsp
 * 수강했던 모든 과목 출력 화면
-- ***목록 정보 : ****
+- ***목록 정보 : ***
   1) Show all Courses
 - Controller...에서 이 jsp로 내용을 넘겨준다.
 - **items="${course}**로 넘겨받은 내용을 forEach로 반복하며 수강했던 모든 과목에 대한 정보를 출력한다.
 - go home 누르면 -> home.jsp 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
-## * coursePerSemester.jsp
+## coursePerSemester.jsp
 * 학기별 수강했던 과목과 수강 학점 출력 화면
 - ***목록 정보: ***  2) Inquiry course credits per semester
 - Controller...에서 이 jsp로 내용을 넘겨준다.
@@ -30,7 +30,7 @@
 - go home 누르면 -> home.jsp 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
-## * creditDetails.jsp
+## creditDetails.jsp
 * 학기별 수강했던 과목에 대한 상세한 정보 출력 화면
 - ***목록 정보: ***  2') Credit details
 - Controller...에서 이 jsp로 내용을 넘겨준다.
@@ -42,27 +42,27 @@ ${creditDetails.division}- =>`<a href="${pageContext.request.contextPath}/subjec
 
 
 
-## * registerFail.jsp
+## registerFail.jsp
 * register 화면
 - id, password, name, gender, email를 입력
 - register(submit)누르면 -> doRegister(controller)호출
 
-## * registerForCourse.jsp
+## registerForCourse.jsp
 * register Fail 화면
 - Register Failed
 - *Enter all required information! OR *Username already taken! 출력
 - 이용자가 go to home page 클릭 시 --> index page
 
-## * registerSuccess.jsp
+## registerSuccess.jsp
 * register Success 화면
 - Your registered successfully.
 - ${넘겨받은 customer} 정보들을 출력
 - 이용자가 go to home page 클릭 시 --> index page
 
-## * registrationDetails.jsp
+## registrationDetails.jsp
 * error 화면
 - 이용자가 go to home page 클릭 시 --> index page
 
-## * subjectListPerSemester.jsp
+## subjectListPerSemester.jsp
 * error 화면
 - 이용자가 go to home page 클릭 시 --> index page
