@@ -1,4 +1,4 @@
-Welcome to the AffairsInformationSystem wiki!
-
-
-[Controller](https://github.com/gmlwjd9405/AffairsInformationSystem.wiki.git)
+# Welcome to the AffairsInformationSystem wiki!
+: This is the home page for affairs information system
+## M(model)
+### * Course.java
