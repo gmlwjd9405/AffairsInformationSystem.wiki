@@ -13,7 +13,7 @@
 * main 화면
 - 이용자가 원하는 목록 선택하여 해당 page로 이동 
 - =>`<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
-- 목록 정보
+- ***목록 정보
   1. 1) Show all Courses
   2. 2) Inquiry course credits per semester
   3. 3) Credit details 
@@ -22,9 +22,9 @@
 
 ### * course.jsp
 * 수강했던 모든 과목 출력 화면
-- 목록 1) Show all Courses
+- ***목록 정보 1) Show all Courses***
 - Controller...에서 이 jsp로 내용을 넘겨준다.
-- items="${course}로 넘겨받은 내용을 forEach로 반복하며 수강했던 모든 과목에 대한 정보를 출력한다.
+- **items="${course}**로 넘겨받은 내용을 forEach로 반복하며 수강했던 모든 과목에 대한 정보를 출력한다.
 - go home 누르면 -> -> home.jsp 호출
   <a href="${pageContext.request.contextPath}"> go home </a>
 
