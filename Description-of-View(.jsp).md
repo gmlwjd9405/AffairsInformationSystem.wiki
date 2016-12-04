@@ -73,9 +73,9 @@
 - Controller...에서 이 jsp로 내용을 넘겨준다.
 - **items="${message}"**로 넘겨받은 내용을 출력한다.
 - register again누르면 -> /registerForCourse호출
-- =>`<a href="${pageContext.request.contextPath}/registerForCourse">`
+- =>`<a href="${pageContext.request.contextPath}/registerForCourse"> register again </a>`
 - show my registration누르면 -> /registrationDetails호출
-- =>`<a href="${pageContext.request.contextPath}/registerForCourse">`
+- =>`<a href="${pageContext.request.contextPath}/registerForCourse"> show my registration </a>`
 - go home 누르면 /home 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
