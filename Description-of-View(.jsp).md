@@ -76,7 +76,7 @@
 - =>`<a href="${pageContext.request.contextPath}/registerForCourse"> register again </a>`
 - show my registration누르면 -> /registrationDetails호출
 - =>`<a href="${pageContext.request.contextPath}/registerForCourse"> show my registration </a>`
-- go home 누르면 /home 호출
+- go home 누르면 -> /home 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
 ## registerFail.jsp
@@ -96,7 +96,7 @@
 - code 입력 시 제약사항 체크
 - register again누르면 -> /registerForCourse호출
 - =>`<a href="${pageContext.request.contextPath}/registerForCourse"> register again </a>`
-- go home 누르면 /home 호출
+- go home 누르면 -> /home 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
 
