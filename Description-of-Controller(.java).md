@@ -22,10 +22,10 @@
 
 
 
-## DAO
-### * CourseDAO.java
+# DAO
+## * CourseDAO.java
 * login에 대한 server의 처리
 
-### * CourseMapper.java
+## * CourseMapper.java
 * login에 대한 server의 처리
 
