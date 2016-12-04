@@ -1,3 +1,4 @@
 Welcome to the AffairsInformationSystem wiki!
 
-[Description of M(Model)](Description of M(Model))
+
+[Controller](https://github.com/gmlwjd9405/AffairsInformationSystem.wiki.git)
