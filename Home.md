@@ -1,29 +1,29 @@
 # Welcome to the AffairsInformationSystem wiki!
 : This is the home page for affairs information system
 ## M(model)
-### * Course.java
+* Course.java
 
 
 ## V(view)
-### * home.jsp
-### * course.jsp
-### * coursePerSemester.jsp
-### * creditDetails.jsp
-### * registerFail.jsp
-### * registerForCourse.jsp
-### * registerSuccess.jsp
-### * registrationDetails.jsp
-### * subjectListPerSemester.jsp
+* home.jsp
+* course.jsp
+* coursePerSemester.jsp
+* creditDetails.jsp
+* registerFail.jsp
+* registerForCourse.jsp
+* registerSuccess.jsp
+* registrationDetails.jsp
+* subjectListPerSemester.jsp
 
 ## C(controller)
-### * CourseController.java
-### * HomeController.java
+* CourseController.java
+* HomeController.java
 
 ## Service
-### * CourseService.java
+* CourseService.java
 
 ## DAO
-### * CourseDAO.java
-### * CourseMapper.java
+* CourseDAO.java
+* CourseMapper.java
 
 
