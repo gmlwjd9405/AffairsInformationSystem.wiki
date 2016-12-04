@@ -95,7 +95,7 @@
 - => 내가 수강신청한 과목의 정보들을 출력
 - code 입력 시 제약사항 체크
 - register again누르면 -> /registerForCourse호출
-- =>`<a href="${pageContext.request.contextPath}/registerForCourse">`
+- =>`<a href="${pageContext.request.contextPath}/registerForCourse"> register again </a>`
 - go home 누르면 /home 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
