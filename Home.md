@@ -3,19 +3,40 @@
 ## M(model)
 ### * Course.java
 * 학사 정보
-- id, password, name, gender, email에 대한 정보를 가짐
-
-
+- year, semester, code, division, credit에 대한 정보를 가짐
+- 새로운 과목을 수강신청할 때 code를 입력하는 데 필요한 제약조건 존재
+ 1. @Size(min=7, max=7, message="The Code Number must be 7 chars")
+ 2. @NotEmpty(message="The Code Number Cannot Be Empty")
 
 ## V(view)
-### * course.jsp
+### * home.jsp
 * main 화면
-- 이용자가 login과 register를 선택하여 해당 page로 이동
+- 이용자가 원하는 목록 선택하여 해당 page로 이동
+  ex. <a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>
+- 목록 정보
+  1) Show all Courses
+  2) Inquiry course credits per semester
+  3) Credit details 
+  4) Register for a course 
+  5) Registration details </a>
+
+### * course.jsp
+* 수강했던 모든 과목 출력 화면
+- 목록 1) Show all Courses
+- Controller...에서 이 jsp로 내용을 넘겨준다.
+- items="${course}로 넘겨받은 내용을 forEach로 반복하며 수강했던 모든 과목에 대한 정보를 출력한다.
+- go home 누르면 -> -> home.jsp 호출
+  <a href="${pageContext.request.contextPath}"> go home </a>
 
 ### * coursePerSemester.jsp
-* login 화면
-- id, password를 입력
-- login(submit)누르면 -> doLogin(controller)호출
+* 학기별 수강했던 과목과 수강 학점 출력 화면
+- 목록 2) Inquiry course credits per semester
+- Controller...에서 이 jsp로 내용을 넘겨준다.
+- items="${coursePerSemester}"로 넘겨받은 내용을 출력한다.
+- 학기별 수강했던 과목의 상세 정보를 보기 위해 details 누르면 
+  `<a href="${pageContext.request.contextPath}/subjectListPerSemester?year=${coursePerSemester.year}&semester=${coursePerSemester.semester}"> details </a>`
+- go home 누르면 -> -> home.jsp 호출
+  `<a href="${pageContext.request.contextPath}"> go home </a>`
 
 ### * creditDetails.jsp
 * login Fail 화면
@@ -23,10 +44,7 @@
 - *Enter all required information! OR *The details you entered were not found in our system! 출력
 - 이용자가 go to home page 클릭 시 --> index page
 
-### * home.jsp
-* login Success 화면
-- ${넘겨받은 customer.name} logged in successfully.
-- 이용자가 go to home page 클릭 시 --> index page
+
 
 ### * registerFail.jsp
 * register 화면
