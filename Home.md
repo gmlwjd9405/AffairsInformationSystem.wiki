@@ -14,3 +14,16 @@
 ### * registerSuccess.jsp
 ### * registrationDetails.jsp
 ### * subjectListPerSemester.jsp
+
+## C(controller)
+### * CourseController.java
+### * HomeController.java
+
+## Service
+### * CourseService.java
+
+## DAO
+### * CourseDAO.java
+### * CourseMapper.java
+
+
