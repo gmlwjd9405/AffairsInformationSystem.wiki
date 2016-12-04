@@ -3,12 +3,12 @@
 ## home.jsp
 * main 화면
 - 이용자가 원하는 목록 선택하여 해당 page로 이동 
-- =>`<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
+- => ex. `<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
 - ***목록 정보***
   1. 1) Show all Courses
   2. 2) Inquiry course credits per semester - 2') Subject Details Per Semester
   3. 3) Credit details 
-  4. 4) Register for a course  - 4') Success / 4") Fail
+  4. 4) Register for a course  - 4') Success,  4") Fail
   5. 5) Registration details
 
 ## course.jsp
@@ -67,19 +67,6 @@
 - go home 누르면 -> /home 호출
 - =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
-
-## registrationDetails.jsp
-* 나의 2017년 1학기 수강 신청 내역 출력 화면
-- ***목록 정보*** : 5) Registration details
-- Controller...에서 이 jsp로 내용을 넘겨준다.
-- **items="${registrationDetails}"**로 넘겨받은 내용을 forEach로 반복하며 출력한다.
-- => 내가 수강신청한 과목의 정보들을 출력
-- code 입력 시 제약사항 체크
-- register again누르면 -> /registerForCourse호출
-- =>`<a href="${pageContext.request.contextPath}/registerForCourse">`
-- go home 누르면 /home 호출
-- =>`<a href="${pageContext.request.contextPath}"> go home </a>`
-
 ## registerSuccess.jsp
 * 수강 신청에 대한 성공 처리 화면
 - ***목록 정보*** : 4') Success
@@ -98,6 +85,21 @@
 - Controller...에서 이 jsp로 내용을 넘겨준다.
 - **items="${message}"**로 넘겨받은 내용을 출력한다.
 - .. registerSuccess.jsp와 동일하게 처리
+
+
+## registrationDetails.jsp
+* 나의 2017년 1학기 수강 신청 내역 출력 화면
+- ***목록 정보*** : 5) Registration details
+- Controller...에서 이 jsp로 내용을 넘겨준다.
+- **items="${registrationDetails}"**로 넘겨받은 내용을 forEach로 반복하며 출력한다.
+- => 내가 수강신청한 과목의 정보들을 출력
+- code 입력 시 제약사항 체크
+- register again누르면 -> /registerForCourse호출
+- =>`<a href="${pageContext.request.contextPath}/registerForCourse">`
+- go home 누르면 /home 호출
+- =>`<a href="${pageContext.request.contextPath}"> go home </a>`
+
+
 
 
 
