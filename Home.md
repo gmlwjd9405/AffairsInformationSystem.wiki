@@ -13,36 +13,41 @@
 * main 화면
 - 이용자가 원하는 목록 선택하여 해당 page로 이동 
 - =>`<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
-- ***목록 정보
+- ***목록 정보***
   1. 1) Show all Courses
-  2. 2) Inquiry course credits per semester
+  2. 2) Inquiry course credits per semester - 2') Credit details
   3. 3) Credit details 
   4. 4) Register for a course 
   5. 5) Registration details </a>
 
 ### * course.jsp
 * 수강했던 모든 과목 출력 화면
-- ***목록 정보 1) Show all Courses***
+- ***목록 정보: *** 1) Show all Courses
 - Controller...에서 이 jsp로 내용을 넘겨준다.
 - **items="${course}**로 넘겨받은 내용을 forEach로 반복하며 수강했던 모든 과목에 대한 정보를 출력한다.
-- go home 누르면 -> -> home.jsp 호출
-  <a href="${pageContext.request.contextPath}"> go home </a>
+- go home 누르면 -> home.jsp 호출
+- =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
 ### * coursePerSemester.jsp
 * 학기별 수강했던 과목과 수강 학점 출력 화면
-- 목록 2) Inquiry course credits per semester
+- ***목록 정보: ***  2) Inquiry course credits per semester
 - Controller...에서 이 jsp로 내용을 넘겨준다.
-- items="${coursePerSemester}"로 넘겨받은 내용을 출력한다.
+- **items="${coursePerSemester}"**로 넘겨받은 내용을 출력한다.
 - 학기별 수강했던 과목의 상세 정보를 보기 위해 details 누르면 
-  `<a href="${pageContext.request.contextPath}/subjectListPerSemester?year=${coursePerSemester.year}&semester=${coursePerSemester.semester}"> details </a>`
-- go home 누르면 -> -> home.jsp 호출
-  `<a href="${pageContext.request.contextPath}"> go home </a>`
+- => 선택한 학기의 정보로 year과 semester를 /subjectListPerSemester 로 보낸다.
+- =>`<a href="${pageContext.request.contextPath}/subjectListPerSemester?year=${coursePerSemester.year}&semester=${coursePerSemester.semester}"> details </a>`
+- go home 누르면 -> home.jsp 호출
+- =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
 ### * creditDetails.jsp
-* login Fail 화면
-- Login Failed: ${넘겨받은 id} is not present.
-- *Enter all required information! OR *The details you entered were not found in our system! 출력
-- 이용자가 go to home page 클릭 시 --> index page
+* 학기별 수강했던 과목에 대한 상세한 정보 출력 화면
+- ***목록 정보: ***  2') Credit details
+- Controller...에서 이 jsp로 내용을 넘겨준다.
+- **items="${creditDetails}", ${totalCredits}**로 넘겨받은 내용을 출력한다.
+- => ${creditDetails.division} 👍 :
+${creditDetails.division}- =>`<a href="${pageContext.request.contextPath}/subjectListPerSemester?year=${coursePerSemester.year}&semester=${coursePerSemester.semester}"> details </a>`
+- go home 누르면 -> home.jsp 호출
+- =>`<a href="${pageContext.request.contextPath}"> go home </a>`
 
 
 
