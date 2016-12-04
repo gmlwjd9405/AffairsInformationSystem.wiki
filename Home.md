@@ -5,14 +5,14 @@
 * 학사 정보
 - year, semester, code, division, credit에 대한 정보를 가짐
 - 새로운 과목을 수강신청할 때 code를 입력하는 데 필요한 제약조건 존재
- 1. @Size(min=7, max=7, message="The Code Number must be 7 chars")
- 2. @NotEmpty(message="The Code Number Cannot Be Empty")
+ 1.` @Size(min=7, max=7, message="The Code Number must be 7 chars")`
+ 2. `@NotEmpty(message="The Code Number Cannot Be Empty")`
 
 ## V(view)
 ### * home.jsp
 * main 화면
-- 이용자가 원하는 목록 선택하여 해당 page로 이동
-* * `<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
+- 이용자가 원하는 목록 선택하여 해당 page로 이동 
+  `<a href="${pageContext.request.contextPath}/course"> 1) Show all Courses </a>`
 - 목록 정보
   1) Show all Courses
   2) Inquiry course credits per semester
